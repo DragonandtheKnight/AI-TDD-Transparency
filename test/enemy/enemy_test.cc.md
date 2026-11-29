@@ -31,3 +31,5 @@ All of `src/enemy/` is my code, including `deal_dmg`, `heal`, `add_shield`, `cle
 - Implementation: `ec033c1` "Implement deal_dmg, shield and death handling, TDD tests passed"
 - Heal tests: `4203757` "TDD test for heal function"
 - Heal implementation: `78d1101` "Passed TDD test for heal and Enemy_type change"
+- Negative-amount rejection (`deal_dmg`, `heal`, `add_shield`): `8e3beeb` "Add TDD test for rejecting negative amounts in deal_dmg, heal and add_shield" -> `0bd1b12` "Passed TDD test for negative input, also added const"
+- Alive state after `add_shield`: `f7d7f5a` "Add TDD test for is alive on add shield" -> `b5e3f14` "Passed test for is alive on add shield"
