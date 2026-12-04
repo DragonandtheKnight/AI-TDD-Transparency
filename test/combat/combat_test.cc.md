@@ -42,3 +42,31 @@ Combat was built in rounds. Each round we went over one slice of behaviour first
 - Enemy slot validation: `ee0d0e0` -> `9fce803`
 - AP accumulation, energy cap, next-AP buff: `dfc28a4` -> `3855f71`
 - Guard test, event upgrade reaching the next battle: `aab82b7` (added green, guards a regression)
+
+
+## Update by 1nkWang (PR #69)
+
+**File:** `test/combat/combat_test.cc`
+**Contributor:** `1nkWang`
+**AI Tool:** OpenAI Codex (history review and report preparation; the historical test-generation tool is not recorded in these commits)
+
+### Input
+
+- Test revised enemy-intent damage, percentage scaling, and round-based enrage.
+- Scope reconstructed from the cited file diffs; the original AI prompts are not recorded in git.
+
+### Output
+
+- `f36645e` changed only NextActCardDescribesTheIntent: the expected Goblin description now says 3 damage instead of 5.
+- `3d37475` added three CombatRulesTest cases: 150% enemy damage changes a 10-damage hit to 15; 50% player healing changes a 10-point heal to 5; and enrage changes the enemy damage percentage from 120 to 130 at round 3 and 140 at round 4.
+- No test execution or pass/fail result is claimed from these diffs; tests were not rerun for this documentation update.
+
+### Human Contribution
+
+- Updated the intent-description assertion and added focused percentage/enrage tests. The cited commits are authored by 1nkWang; git does not distinguish manual edits from assisted edits.
+
+### References
+
+- [Pull request #69](https://github.com/DragonandtheKnight/Dragon-and-the-Knight/pull/69)
+- [Commit `f36645e`](https://github.com/DragonandtheKnight/Dragon-and-the-Knight/commit/f36645ef402ca3ebed31c8a8733f6879da42e38b)
+- [Commit `3d37475`](https://github.com/DragonandtheKnight/Dragon-and-the-Knight/commit/3d37475d5451950c06b97dfbc13842520d19ce3f)
